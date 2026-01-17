@@ -1,5 +1,7 @@
 # PC-Assemble-Lab
-**Couse:** Technology and Information System (SECP1513)
+**Couse:** Technology and Information System (SECP1513) 
+
+**Group:** 7
 
 ## Reflection
 On 30/12/2025, I participated in a hands-on PC Maintenance session. Through this practical session, 
